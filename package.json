@@ -1,0 +1,17 @@
+{
+  "name": "pratica-individual-navegador",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.0.0" },
+  "scripts": {
+    "exemplo:playwright": "playwright test exemplo",
+    "playwright": "playwright test missao",
+    "exemplo:selenium": "node --test selenium/exemplo.test.js",
+    "selenium": "node --test selenium/missao.test.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.1",
+    "selenium-webdriver": "4.51.0"
+  }
+}
