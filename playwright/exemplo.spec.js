@@ -10,7 +10,7 @@ test("adiciona uma tarefa", async ({ page }) => {
   await campo.press("Enter");
 
   await expect(page.getByTestId("todo-item"))
-    .toHaveText(["Estudar Java"]);
+    .toHaveText(["Estudar teste"]);
 
   // Captura de tela para entregar como evidência
   await page.screenshot({
