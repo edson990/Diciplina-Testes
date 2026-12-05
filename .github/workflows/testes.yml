@@ -53,5 +53,10 @@ jobs:
       - name: Instalar dependências
         run: npm ci
 
+      - name: Instalar Google Chrome
+        uses: browser-actions/setup-chrome@v2
+
       - name: Executar Selenium
         run: npm run exemplo:selenium
+        env:
+          SEM_JANELA: true
