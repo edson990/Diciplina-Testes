@@ -27,6 +27,8 @@ jobs:
 
       - name: Executar testes
         run: npm run exemplo:playwright
+        env:
+          SEM_JANELA: true
 
       - name: Salvar captura de tela
         if: always()
