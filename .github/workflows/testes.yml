@@ -25,7 +25,7 @@ jobs:
       - name: Instalar navegadores
         run: npx playwright install --with-deps chromium
 
-      - name: Executar testes
+      - name: Executar Playwright
         run: npm run exemplo:playwright
         env:
           SEM_JANELA: true
@@ -36,3 +36,22 @@ jobs:
         with:
           name: evidencia-playwright
           path: evidencia.png
+
+  selenium:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar o projeto
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Executar Selenium
+        run: npm run exemplo:selenium
